@@ -128,3 +128,19 @@
     @apply font-sans;
   }
 }
+/* Claten theme */
+:root { --brand: #f97e6c; --ink: #343434; }
+body { font-family: var(--font-montserrat), sans-serif; color: #333; background: #fff; }
+.title-line { position: relative; display: inline-block; }
+.title-line::after { content: ""; position: absolute; left: 50%; bottom: -12px; width: 92px; height: 2px; background: var(--brand); transform: translateX(-50%); }
+.rte { line-height: 1.7; }
+.rte img { max-width: 100%; height: auto; margin: 12px auto; }
+.rte h2, .rte h3 { font-weight: 700; font-size: 1.15rem; margin: 18px 0 8px; }
+.rte p { margin: 8px 0; }
+.rte table { border-collapse: collapse; width: 100%; max-width: 500px; }
+.rte td { border: 1px solid #e5e5e5; padding: 6px 10px; }
+.rte ul { list-style: disc; padding-left: 20px; }
+
+:root {
+  --font-montserrat: "Montserrat";
+}

@@ -1,0 +1,192 @@
+{
+  "name": "Template Claten",
+  "logo": "/images/logo.webp",
+  "logoFooter": "/images/logo_footer.webp",
+  "slider": {
+    "desktop": "/images/slider_1.webp",
+    "mobile": "/images/slider_1_mb.webp"
+  },
+  "bannerMen": "/images/img_banner_watch_men.webp",
+  "bannerAccessory": "/images/img_banner_accessory.webp",
+  "breadcrumbCollection": "/images/img_banner_brea_col.webp",
+  "breadcrumbBlog": "/images/img_banner_brea_blog.webp",
+  "brands": [
+    "/images/brand1.webp",
+    "/images/brand2.webp",
+    "/images/brand3.webp",
+    "/images/brand4.webp",
+    "/images/brand5.webp"
+  ],
+  "services": [
+    {
+      "icon": "/images/icon_service_1.webp",
+      "title": "Vận chuyển toàn cầu",
+      "text": "Chúng tôi miễn phí vận chuyển với tất cả các đơn hàng trị giá trên 2.000.000Đ"
+    },
+    {
+      "icon": "/images/icon_service_2.webp",
+      "title": "Hỗ trợ online 24/24",
+      "text": "Chúng tôi luôn luôn hỗ trợ khách hàng 24/24 tất cả các ngày trong tuần"
+    },
+    {
+      "icon": "/images/icon_service_3.webp",
+      "title": "Miễn phí đổi trả",
+      "text": "Miễn phí đổi trả trong vòng 15 ngày đầu tiên áp dụng cho tất cả các mặt hàng"
+    },
+    {
+      "icon": "/images/icon_service_4.webp",
+      "title": "Quà tặng hấp dẫn",
+      "text": "Chương trình khuyễn mãi cực lớn và hấp dẫn vào mỗi chủ nhật hàng tuần"
+    }
+  ],
+  "categories": [
+    {
+      "image": "/images/cate_1.webp",
+      "title": "Đồng hồ nam",
+      "href": "/dong-ho-nam"
+    },
+    {
+      "image": "/images/cate_2.webp",
+      "title": "Phụ kiện nữ",
+      "href": "/phu-kien-nu"
+    },
+    {
+      "image": "/images/cate_3.webp",
+      "title": "Đồng hồ nữ",
+      "href": "/dong-ho-nu"
+    },
+    {
+      "image": "/images/cate_4.webp",
+      "title": "Phụ kiện nam",
+      "href": "/phu-kien-nam"
+    }
+  ],
+  "nav": [
+    {
+      "title": "Trang chủ",
+      "href": "/"
+    },
+    {
+      "title": "Giới thiệu",
+      "href": "/gioi-thieu"
+    },
+    {
+      "title": "Sản phẩm",
+      "href": "/collections/all",
+      "children": [
+        {
+          "href": "/dong-ho-nam",
+          "title": "Đồng hồ nam"
+        },
+        {
+          "href": "/dong-ho-nu",
+          "title": "Đồng hồ nữ"
+        },
+        {
+          "href": "/dong-ho-moi-ve",
+          "title": "Đồng hồ mới về"
+        },
+        {
+          "href": "/phu-kien-nam",
+          "title": "Phụ kiện nam"
+        },
+        {
+          "href": "/dong-ho-seiko",
+          "title": "Đồng hồ Seiko"
+        },
+        {
+          "href": "/dong-ho-orient",
+          "title": "Đồng hồ Orient"
+        },
+        {
+          "href": "/dong-ho-olumpia-star",
+          "title": "Đồng hồ Olumpia Star"
+        },
+        {
+          "href": "/phu-kien-nu",
+          "title": "Phụ kiện nữ"
+        },
+        {
+          "href": "/dong-ho-thoi-trang",
+          "title": "Đồng hồ thời trang"
+        },
+        {
+          "href": "/dong-ho-thong-minh",
+          "title": "Đồng hồ thông minh"
+        },
+        {
+          "href": "/day-dong-ho",
+          "title": "Dây đồng hồ"
+        }
+      ]
+    },
+    {
+      "title": "Tin tức",
+      "href": "/tin-tuc"
+    },
+    {
+      "title": "Liên hệ",
+      "href": "/lien-he"
+    }
+  ],
+  "contact": {
+    "company": "NAD Technologies",
+    "address": "TP. Hồ Chí Minh, Việt Nam",
+    "phone": "0859571638",
+    "phoneDisplay": "0859.571.638",
+    "email": "nad.duyna@gmail.com",
+    "website": "https://www.nadtech.app/",
+    "hours": "Giờ làm việc: Từ 9:00 đến 22:00 các ngày trong tuần từ Thứ 2 đến Chủ nhật",
+    "facebook": "https://www.facebook.com/Saccapabha",
+    "zalo": "https://zalo.me/0859571638"
+  },
+  "home": {
+    "tabs": [
+      {
+        "title": "Đồng hồ nam",
+        "products": [
+          "black-link",
+          "slate",
+          "rose-gold-brown",
+          "ralley-green-gunmetal"
+        ]
+      },
+      {
+        "title": "Đồng hồ nữ",
+        "products": [
+          "coronada-blanc",
+          "bloom-rose",
+          "rodeo"
+        ]
+      },
+      {
+        "title": "Phụ kiện",
+        "products": [
+          "minimal-cuff",
+          "twist-cuff",
+          "crown-cuff"
+        ]
+      }
+    ],
+    "flashSale": [
+      "black-link",
+      "rose-gold-brown"
+    ],
+    "men": [
+      "black-link",
+      "slate",
+      "rose-gold-brown",
+      "ralley-green-gunmetal"
+    ],
+    "women": [
+      "coronada-blanc",
+      "bloom-rose",
+      "rodeo"
+    ],
+    "accessory": [
+      "minimal-cuff",
+      "twist-cuff",
+      "crown-cuff"
+    ]
+  }
+}

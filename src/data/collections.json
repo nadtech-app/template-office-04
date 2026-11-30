@@ -1,0 +1,115 @@
+[
+  {
+    "handle": "collections/all",
+    "name": "Tất cả sản phẩm",
+    "products": [
+      "black-link",
+      "slate",
+      "rose-gold-brown",
+      "ralley-green-gunmetal",
+      "coronada-blanc",
+      "bloom-rose",
+      "rodeo",
+      "minimal-cuff",
+      "twist-cuff",
+      "crown-cuff"
+    ]
+  },
+  {
+    "handle": "dong-ho-nam",
+    "name": "Đồng hồ nam",
+    "products": [
+      "black-link",
+      "slate",
+      "rose-gold-brown",
+      "ralley-green-gunmetal"
+    ]
+  },
+  {
+    "handle": "dong-ho-nu",
+    "name": "Đồng hồ nữ",
+    "products": [
+      "coronada-blanc",
+      "bloom-rose",
+      "rodeo"
+    ]
+  },
+  {
+    "handle": "dong-ho-moi-ve",
+    "name": "Đồng hồ mới về",
+    "products": []
+  },
+  {
+    "handle": "phu-kien-nam",
+    "name": "Phụ kiện nam",
+    "products": []
+  },
+  {
+    "handle": "dong-ho-seiko",
+    "name": "Đồng hồ Seiko",
+    "products": []
+  },
+  {
+    "handle": "dong-ho-orient",
+    "name": "Đồng hồ Orient",
+    "products": []
+  },
+  {
+    "handle": "dong-ho-olumpia-star",
+    "name": "Đồng hồ Olumpia Star",
+    "products": []
+  },
+  {
+    "handle": "phu-kien-nu",
+    "name": "Phụ kiện nữ",
+    "products": []
+  },
+  {
+    "handle": "dong-ho-thoi-trang",
+    "name": "Đồng hồ thời trang",
+    "products": []
+  },
+  {
+    "handle": "dong-ho-thong-minh",
+    "name": "Đồng hồ thông minh",
+    "products": []
+  },
+  {
+    "handle": "day-dong-ho",
+    "name": "Dây đồng hồ",
+    "products": []
+  },
+  {
+    "handle": "san-pham-khuyen-mai",
+    "name": "Sản phẩm khuyến mãi",
+    "products": [
+      "black-link",
+      "rose-gold-brown",
+      "ralley-green-gunmetal"
+    ]
+  },
+  {
+    "handle": "phu-kien",
+    "name": "Phụ kiện",
+    "products": [
+      "minimal-cuff",
+      "twist-cuff",
+      "crown-cuff"
+    ]
+  },
+  {
+    "handle": "dong-ho-kaishmar",
+    "name": "Đồng hồ Kaishmar",
+    "products": []
+  },
+  {
+    "handle": "dong-ho-weimar",
+    "name": "Đồng hồ Weimar",
+    "products": []
+  },
+  {
+    "handle": "dong-ho-blossom",
+    "name": "Đồng hồ Blossom",
+    "products": []
+  }
+]
