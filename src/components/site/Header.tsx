@@ -36,7 +36,7 @@ export default function Header() {
             <input name="query" placeholder="Tìm kiếm sản phẩm" aria-label="Tìm kiếm sản phẩm" className="w-44 border border-[#e5e5e5] px-3 py-1.5 text-sm outline-none focus:border-[var(--brand)]" />
           </form>
           <button className="lg:hidden" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+            <i className="fa-solid fa-bars" style={{ fontSize: 24 }} aria-hidden="true" />
           </button>
         </div>
       </div>
